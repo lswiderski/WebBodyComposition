@@ -134,7 +134,7 @@ The app is a Next.js project with no server-side code of its own. Garmin sync ne
 Render can host both the web app and the YAGCC Docker container, so everything lives on one platform.
 
 1. **Garmin proxy:** new *Web Service* from the YAGCC repository, runtime *Docker*. Note its URL.
-2. **Web app:** new *Web Service* from this repository, build command `npm ci && npm run build`, start command `npm start`. Under *Environment*, set `NEXT_PUBLIC_YAGCC_URL` to the proxy URL from step 1.
+2. **Web app:** new *Static Site* from this repository, build command `npm ci && npm run build`, publish directory `out`. Static sites are free and never sleep. Under *Environment*, set `NEXT_PUBLIC_YAGCC_URL` to the proxy URL from step 1.
 
 ### Vercel
 

@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build && next export",
     "start": "next start",
     "lint": "next lint",
     "test": "node --test services/bodyComposition.test.mjs services/vitafit.test.mjs services/appleHealth.test.mjs services/syncMessages.test.mjs"
